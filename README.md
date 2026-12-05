@@ -1,24 +1,56 @@
 # MV Mapa Mental
 
-Website interativo para criar, organizar e visualizar mapas mentais de forma rápida e intuitiva, com zoom de precisão e exportação em PNG ou PDF.
+Aplicativo web para criar, organizar e visualizar mapas mentais de forma rápida, flexível e visual.
 
-Este repositório é o **site do MV Mapa Mental** (site estático, PWA instalável).
+🔗 **Acesse o site:** [88mvcodeup9.github.io/MV-Mapa-mental](https://88mvcodeup9.github.io/MV-Mapa-mental/)
 
----
+## Capturas reais do site
 
-## Executar localmente
+### Tela inicial
+
+![Tela inicial do MV Mapa Mental](Capa/captura-inicial.png)
+
+Crie um mapa mental, importe um arquivo existente ou continue o último mapa salvo. A interface é responsiva e funciona também em telas menores.
+
+### Configurações
+
+![Configurações do aplicativo](Capa/captura-fluxo.png)
+
+O aplicativo oferece tema claro e escuro, salvamento automático e preferências para confirmação de exclusão e dicas no canvas.
+
+### Editor visual
+
+![Editor visual do mapa mental](Capa/captura-editor.png)
+
+O editor permite organizar tópicos em ramificações, editar títulos e anotações, ajustar o zoom, salvar o mapa e exportar em diferentes formatos.
+
+## Funcionalidades
+
+- Criação e edição visual de mapas mentais.
+- Tópicos, subtópicos, conexões e anotações.
+- Imagens, links, vídeos, código e tabelas.
+- Salvamento automático no dispositivo.
+- Biblioteca de mapas com busca, favoritos, duplicação e importação.
+- Exportação em `.mindmap`, Markdown e PDF no aplicativo desktop.
+- Tema claro e escuro.
+- Layout responsivo para celular e desktop.
+- PWA instalável e suporte offline após a primeira abertura.
+
+## Como executar localmente
 
 ```bash
 python3 servidor.py
 ```
 
-## Usar como PWA ou dentro de WebView
+Depois, abra `http://localhost:8001` no navegador.
 
-O site agora inclui `manifest.webmanifest`, `sw.js` e `webview.js`.
+## Estrutura das evidências
 
-- No navegador, abra pelo servidor HTTP e use “Instalar aplicativo” para instalar como PWA.
-- No Android/iOS, carregue a URL do site no WebView. O arquivo `webview.js` expõe `window.MapaMentalApp` e envia links externos para a ponte nativa.
-- A ponte aceita `ReactNativeWebView.postMessage`, `webkit.messageHandlers.mapaMental.postMessage` ou `Android.postMessage`.
-- Para o botão voltar nativo, envie para a página `{ "type": "back" }`.
+As imagens usadas nesta divulgação estão na pasta [`Capa/`](Capa/):
 
-O aplicativo continua funcionando offline depois da primeira abertura em um endereço HTTP/HTTPS, usando o service worker. Em um WebView nativo, o app pode carregar a URL publicada ou os arquivos estáticos empacotados localmente.
+| Arquivo | Conteúdo |
+| --- | --- |
+| `captura-inicial.png` | Tela inicial e biblioteca de mapas |
+| `captura-fluxo.png` | Tela de configurações |
+| `captura-editor.png` | Editor visual com mapa de exemplo |
+
