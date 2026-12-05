@@ -1,0 +1,16 @@
+{
+  "name": "MV Mapa Mental",
+  "short_name": "Mapa Mental",
+  "description": "Crie e organize mapas mentais no celular ou computador.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "categories": ["productivity", "education"],
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
